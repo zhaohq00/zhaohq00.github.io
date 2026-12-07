@@ -1,22 +1,29 @@
 # main links links
 main:
   - title: "About Me"
+    title_zh: "关于我"
     url: "/#about-me"
 
   - title: "News"
+    title_zh: "最新动态"
     url: "/#-news"
 
   - title: "Publications"
+    title_zh: "学术论文"
     url: "/#-publications"
 
   - title: "Honors and Awards"
+    title_zh: "荣誉与奖励"
     url: "/#-honors-and-awards"
 
   - title: "Educations"
+    title_zh: "教育经历"
     url: "/#-educations"
 
   - title: "Talks and Presentations"
+    title_zh: "学术报告与展示"
     url: "/#-talks-and-presentations"
 
   - title: "Services"
+    title_zh: "学术服务"
     url: "/#-services"
