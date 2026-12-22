@@ -1,7 +1,7 @@
 ---
 permalink: /zh/
 title: "赵汉卿的个人主页"
-description: "清华大学博士候选人，研究兴趣包括 AI 智能体安全、网络安全和软件供应链安全。"
+description: "清华大学博士生，研究兴趣包括 AI 智能体安全、网络安全和软件供应链安全。"
 lang: zh-CN
 author_profile: true
 ---
@@ -10,7 +10,7 @@ author_profile: true
 
 # 🧑‍💻 关于我
 
-我是[清华大学](https://www.tsinghua.edu.cn/)[网络科学与网络空间研究院](https://www.insc.tsinghua.edu.cn/)的博士候选人，研究兴趣包括 AI 智能体安全、网络安全和软件供应链安全。目前主要研究公钥基础设施（PKI）和代码签名，预计于 2028 年毕业。2023 年，我从[北京航空航天大学](https://www.buaa.edu.cn/)毕业，同年加入清华大学[网络与信息安全实验室（NISL）](https://netsec.ccert.edu.cn/)，师从[段海新](https://netsec.ccert.edu.cn/people/duanhx/)教授和[应凌云](https://scholar.google.com/citations?&user=eJXxo-gAAAAJ)博士。自 2025 年起，我在[奇安信技术研究院](https://research.qianxin.com/)（北京）担任研究实习生。
+我是[清华大学](https://www.tsinghua.edu.cn/)[网络科学与网络空间研究院](https://www.insc.tsinghua.edu.cn/)电子信息专业博士生，研究兴趣包括 AI 智能体安全、网络安全和软件供应链安全。目前主要研究公钥基础设施（PKI）和代码签名。2023 年，我从[北京航空航天大学](https://www.buaa.edu.cn/)毕业，同年加入清华大学[网络与信息安全实验室（NISL）](https://netsec.ccert.edu.cn/)，师从[段海新](https://netsec.ccert.edu.cn/people/duanhx/)教授和[应凌云](https://scholar.google.com/citations?&user=eJXxo-gAAAAJ)博士。自 2025 年起，我在[奇安信技术研究院](https://research.qianxin.com/)（北京）担任研究实习生。**我预计于 2028 年博士毕业。**
 
 <h1 id="-news">🔥 最新动态</h1>
 
@@ -36,7 +36,7 @@ author_profile: true
 
 <h1 id="-educations">📖 教育经历</h1>
 
-- *2023.09 至今*：[清华大学](https://www.tsinghua.edu.cn/)，电子信息工程专业博士候选人。
+- *2023.09 至今*：[清华大学](https://www.tsinghua.edu.cn/)，电子信息专业博士生。
 - *2019.09 至 2023.06*：[北京航空航天大学](https://www.buaa.edu.cn/)，信息安全专业，工学学士。
 
 <h1 id="-talks-and-presentations">💬 学术报告与展示</h1>
