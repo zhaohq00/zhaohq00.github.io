@@ -19,14 +19,14 @@ redirect_from:
 
 # 🧑‍💻 About Me
 
-I am a Ph.D. student at the [Institute for Network Sciences and Cyberspace](https://www.insc.tsinghua.edu.cn/inscen/), [Tsinghua University](https://www.tsinghua.edu.cn/en/), with broad interests in Internet measurement, protocol security, and software supply-chain security. My current research focuses on public key infrastructure (PKI) and code signing. I graduated from [Beihang University](https://ev.buaa.edu.cn/) in 2023 and joined the [NISL Lab](https://netsec.ccert.edu.cn/en/) at Tsinghua University in the same year to pursue my Ph.D., advised by Professor [Haixin Duan](https://netsec.ccert.edu.cn/people/duanhx/) and [Lingyun Ying](https://scholar.google.com/citations?&user=eJXxo-gAAAAJ). I have been a research intern at [QI-ANXIN](https://en.qianxin.com/about/) Technology Research Institute (Beijing) since 2025.
+I am a Ph.D. candidate at the [Institute for Network Sciences and Cyberspace](https://www.insc.tsinghua.edu.cn/inscen/), [Tsinghua University](https://www.tsinghua.edu.cn/en/), with broad interests in AI agent security, network security, and software supply-chain security. My current research focuses on public key infrastructure (PKI) and code signing. I expect to graduate in 2028. I graduated from [Beihang University](https://ev.buaa.edu.cn/) in 2023 and joined the [NISL Lab](https://netsec.ccert.edu.cn/en/) at Tsinghua University in the same year to pursue my Ph.D., advised by Professor [Haixin Duan](https://netsec.ccert.edu.cn/people/duanhx/) and [Lingyun Ying](https://scholar.google.com/citations?&user=eJXxo-gAAAAJ). I have been a research intern at [QI-ANXIN](https://en.qianxin.com/about/) Technology Research Institute (Beijing) since 2025.
 
 
 # 🔥 News
+- *2026.11*: &nbsp;🎉🎉 Awarded the Friends of Tsinghua – Yantai Talent Scholarship.
 - *2026.09*: &nbsp;🎉🎉 One paper accepted by NDSS 2027.
 - *2026.08*: &nbsp;🎉🎉 Presented a poster at the 1st CCF Network and System Security Conference.
 - *2025.12*: &nbsp;🎉🎉 One paper accepted by NDSS 2026.
-- *2025.10*: &nbsp;🎉🎉 Passed Ph.D. Qualifier Exam.
 
 # 📝 Publications 
 
@@ -37,6 +37,7 @@ I am a Ph.D. student at the [Institute for Network Sciences and Cyberspace](http
 - [Analyzing Compliance and Complications of Integrating  Internationalized X.509 Certificates](files/imc25-unicert.pdf). Mingming Zhang, Jinfeng Guo, Yiming Zhang, Shenglin Zhang, Baojun Liu, **Hanqing Zhao**, Xiang Li, Haixin Duan. **ACM IMC 2025** (CCF-B).
 
 # 🎖 Honors and Awards
+- *2026.11* Friends of Tsinghua – Yantai Talent Scholarship.
 - *2026.3* 2025 Outstanding Intern at QI-ANXIN.
 - *2023.6* Outstanding Graduate of Beihang University.
 
